@@ -21,6 +21,36 @@ I'm Abdulrahman Ahmed, a passionate **Data Analyst** who helps uncover insights 
 
 ## Projects
 
+
+## [Airline Passenger Satisfaction Analysis](https://github.com/AbdulrahmanAhmed66/Airline-Satisfaction-Analysis)
+
+### 📄 Description
+
+This **Airline Passenger Satisfaction Analysis** project demonstrates how I used **Python** to explore airline passenger data, uncover satisfaction patterns, and gain insights into the factors that influence the overall passenger experience.
+
+The main goal was to analyze passenger demographics, travel preferences, flight characteristics, and service quality ratings to better understand customer satisfaction and identify areas where airlines can improve their services.
+
+- 🔹 **Data Preparation** → Imported and explored the airline passenger dataset using **Pandas**, identified missing values, and performed data cleaning to prepare the data for analysis.
+- 🔹 **Exploratory Data Analysis (EDA)** → Analyzed passenger demographics, travel behavior, flight information, and satisfaction patterns to understand the dataset.
+- 🔹 **Data Visualization** → Created different visualizations, including Count Plots, Histograms, KDE Plots, and Line Plots to identify trends and distributions.
+- 🔹 **Comparative Analysis** → Compared passenger satisfaction and service ratings across different categories, including Gender, Customer Type, Type of Travel, Class, and Age.
+- 🔹 **Service Quality Analysis** → Explored passenger ratings for services such as Seat Comfort, In-flight Wi-Fi, Food and Drink, Cleanliness, and In-flight Entertainment.
+
+> 💡 This project strengthened my **Python and Data Analysis skills** and demonstrated how data visualization and exploratory analysis can help businesses understand customer behavior, evaluate service quality, and make data-driven decisions to improve customer satisfaction.
+
+### 🛠 Tools Used
+
+<p align="left">
+  <img src="https://img.icons8.com/color/48/000000/python--v1.png" height="40"/>
+  <img src="https://img.icons8.com/color/48/000000/pandas.png" height="40"/>
+  <img src="https://img.icons8.com/color/48/000000/numpy.png" height="40"/>
+  <img src="https://img.icons8.com/color/48/000000/matplotlib.png" height="40"/>
+  <img src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg" height="40"/>
+</p>
+
+**Exploratory Data Analysis – Data Cleaning – Data Visualization – Statistical Analysis – Customer Satisfaction Analysis**
+
+
 ## [Uber Dashboard](https://github.com/AbdulrahmanAhmed66/Uber_Dashboard)
 ### 📄 Description
 This **Uber Operations Dashboard** project demonstrates how I used **Power BI** to transform raw ride request data into an interactive and insightful analytics solution.
